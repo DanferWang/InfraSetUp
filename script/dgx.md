@@ -11,17 +11,6 @@
 mkdir -p $HOME/.cache/huggingface $HOME/.cache/vllm $HOME/.cache/flashinfer $HOME/.triton $HOME/.cache/b12x
 ```
 
-Setup HF_TOKEN for access the model.
-```shell
-read -s HF_TOKEN
-# paste hugging face token here
-export HF_TOKEN
-echo
-
-# validate
-test -n "$HF_TOKEN" && echo "HF_TOKEN validated"
-```
-
 ```shell
 docker run -t -d \
 --name vllm-qwen3.8-flash-next-fp4 \
