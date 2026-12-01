@@ -1,4 +1,5 @@
-Setup HF_TOKEN for accessing hugging face models.
+# Setup HF_TOKEN for accessing hugging face models
+
 ```shell
 read -s HF_TOKEN
 # paste hugging face token here
